@@ -2,13 +2,13 @@
 class Svipall < Formula
   desc "Local-first web scraping and captcha MCP server for AI agents"
   homepage "https://github.com/ilien-dev/svipall"
-  version "2.7.0"
+  version "2.8.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/ilien-dev/svipall/releases/download/v2.7.0/svipall-2.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "562c400ef56795994487d3cb25fb80d73cfa58a834145c64ecc8cd353d5205c1"
+      url "https://github.com/ilien-dev/svipall/releases/download/v2.8.0/svipall-2.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3fafe8014f2b84b8e8ba31fdf484fd2c9b25d75ed9e18b7b1759e1bdf1772857"
     end
     # No `on_intel`: Intel macOS has no build, and a formula that names a URL the release does not
     # publish fails at download time with nothing useful to read. `brew install` declines here
@@ -17,12 +17,12 @@ class Svipall < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/ilien-dev/svipall/releases/download/v2.7.0/svipall-2.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "79f330753fa7e12d17aa8c2d28fb9c592c83a0dd43280e27466b2967526b16ac"
+      url "https://github.com/ilien-dev/svipall/releases/download/v2.8.0/svipall-2.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "067f699b42a387641264e9b82759f57e0a7d1302dd4655aacd0a435aeedfac97"
     end
     on_intel do
-      url "https://github.com/ilien-dev/svipall/releases/download/v2.7.0/svipall-2.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3b3f2d93973cc8778c0e3e20ec5b30bbdf7504ce10fe0110bcdf6835b8ec2f45"
+      url "https://github.com/ilien-dev/svipall/releases/download/v2.8.0/svipall-2.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "22fa329ed6ce13a096d69a76b6963a673afef3bce542fffe60ac89037b64cb2f"
     end
   end
 
